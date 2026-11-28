@@ -7,7 +7,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon app.js"
+    "dev": "node init && nodemon app.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
